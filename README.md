@@ -1,8 +1,3 @@
-"# Captone\_Project\_Team"
-
 Insurance System Project
-
-Version: 1.0
-
-Developed by: Sam
-
+Version: 2.0
+Developed by: Sam and Team
